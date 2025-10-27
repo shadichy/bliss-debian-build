@@ -47,7 +47,7 @@ jobs:
           echo "arch=$(dpkg --print-architecture)" >> "$GITHUB_OUTPUT"
 
       - name: Upload install.sfs
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: install.sfs
           path: install.sfs
